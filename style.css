@@ -1,0 +1,375 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --main-color: #fcfcfc;
+    --secondary-color: #f8f9fa;
+    --gray-color: #808080;
+    --red-color: #ff0000;
+}
+
+::selection {
+    background: var(--gray-color);
+    color: var(--main-color);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    /* background: #ff0000; */
+    box-shadow: 0 2px 8px var(--gray-color);
+}
+
+nav {
+    /* background: #ff0000; */
+    width: 85%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    /* background: white; */
+}
+
+.logo a {
+    text-decoration: none;
+    color: var(--gray-color);
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.navbar {
+    /* background: cyan; */
+    display: flex;
+    gap: 3rem;
+    list-style-type: none;
+}
+
+.navbar a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--gray-color);
+    padding: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: var(--red-color);
+    color: var(--main-color);
+}
+
+.navbar .active {
+    background: var(--red-color);
+    color: var(--main-color);
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#product {
+    /* background: blue; */
+    width: 100%;
+    /* height: 100vh; */
+    padding: 3rem 0;
+    display: flex;
+    justify-content: center;
+}
+
+#product .container {
+    /* background: cyan; */
+    width: 85%;
+    /* height: 100vh; */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+
+}
+
+#product .container .card {
+    /* background: red; */
+    width: 100%;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px var(--gray-color);
+    padding: 5px;
+}
+
+#product .container .card img {
+    width: 100%;
+    border-radius: 5px;
+
+}
+
+#product .container .card .details {
+    padding: 5px;
+}
+
+#product .container .card .details small {
+    font-weight: bold;
+    color: var(--gray-color);
+}
+
+#product .container .card .details h2 {
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+
+}
+
+#product .container .card .details p {
+    font-size: 1.3rem;
+    color: var(--red-color);
+    font-weight: bold;
+}
+
+/* about */
+#about-us {
+    /* background: blue; */
+    /* height: 100vh; */
+    /* width: 100%; */
+    padding: 3rem 0;
+    display: flex;
+    justify-content: center;
+}
+
+.about-container {
+    /* background: cyan; */
+    width: 85%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+
+
+}
+
+.about-container img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.about-container .right {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.about-container .right small {
+    font-weight: bold;
+    color: #ff0000;
+}
+
+
+.about-container .right h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.about-container .right p {
+    color: #444;
+    line-height: 25px;
+}
+
+/* service */
+
+#service {
+    width: 100%;
+    padding: 3rem 0;
+    display: flex;
+    justify-content: center;
+}
+
+.service-container {
+    /* background: cyan; */
+    width: 85%;
+    text-align: center;
+}
+
+.service-container .service-cards {
+    /* background: blue; */
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.service-container .service-cards .cards {
+    box-shadow: 2px 2px 5px var(--gray-color);
+    padding: 1.5rem 0;
+    border-radius: 12px;
+    line-height: 3rem;
+}
+
+.service-container .service-cards i {
+    font-size: 5rem;
+    color: peru;
+}
+
+.service-container p {
+    color: var(--gray-color);
+}
+
+ /* content section */
+#content-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 5rem 0;
+}
+
+.content-container {
+    width: 85%;
+    /* background-color: aqua; */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.left {
+    width: 100%;
+}
+
+.left h1 {
+    font-size: 3rem;
+    color: var(--red-color);
+    margin-bottom: 2rem;
+}
+
+.left p {
+    color: var(--gray-color);
+    margin-bottom: 2rem;
+}
+
+.info-item {
+    /* background:blue; */
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 20px;
+}
+
+.info-item i {
+    font-size: 20px;
+    color: var(--red-color);
+    padding: 12px;
+    background: var(--secondary-color);
+    border-radius: 10px;
+    text-align: center;
+    width: 40px;
+}
+
+.info-item .info-text {
+    color: var(--gray-color);
+}
+
+.info-item .info-text p {
+    margin-bottom: 0;
+}
+
+.right {
+    /* background:blue; */
+    width: 100%;
+    padding: 3rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px var(--gray-color);
+    border: 1px solid var(--red-color);
+}
+
+.form-group label {
+    font-size: 13px;
+    color: var(--gray-color);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px 16px;
+    background: var(--secondary-color);
+    border-radius: 8px;
+    border: 1px solid var(--red-color);
+    margin-top: 8px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    background: var(--gray-color);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.summit-btn {
+    width: 100%;
+    padding: 14px;
+    background: var(--red-color);
+    border-radius: 8px;
+    color: var(--main-color);
+    font-size: 1rem;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.summit-btn:hover {
+    background: var(--gray-color);
+
+}
+
+.first {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+
+
+.content-container h1 {
+    font-size: 1rem;
+    color: var(--red-color);
+    margin-bottom: 2rem;
+}
+
+/* footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    border-top: 1px solid var(--gray-color);
+}
